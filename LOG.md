@@ -35,10 +35,10 @@ Phần này Nam đã ghi trong lúc hỏi đáp với agent (bản minh họa do
 
 ## 3. Duyệt spec
 
-- Tên tệp spec: ...
-- `node check.mjs spec <tệp spec>` lần đầu (bản agent viết): ...
-- Điều đã sửa khi duyệt (nhờ agent sửa hay tự sửa tay, sửa gì): ...
-- `node check.mjs spec <tệp spec>` sau khi sửa: ...
+- Tên tệp spec: `docs/specs/task-search-filter.md`
+- `node check.mjs spec <tệp spec>` lần đầu (bản agent viết): `Kết quả: 6/7 mục đạt.` (chưa đạt tiêu chí 7 vì ghi "ra đúng các việc của Hà" thay vì số việc cụ thể, và thiếu loại khoảng trắng thừa)
+- Điều đã sửa khi duyệt (nhờ agent sửa hay tự sửa tay, sửa gì): Tự sửa tay: thêm tiêu chí khoảng trắng thừa ở đầu, cuối và giữa hai chữ; sửa tiêu chí lọc `assignee_id=3` thành `việc #1, #5`; sửa lọc theo hạn để bỏ việc chưa đặt hạn (`#4`) theo lời chị Linh; sửa tham số lạ (`?assignee=3`) thành trả 400 `INVALID_QUERY` theo lời Hà; sửa mục Cách tìm và lọc đã chốt cho khớp lời Hà, chị Linh và quyết định ở mục 2 (khoảng trắng thừa, `đ` thành `d` là đề xuất của agent, bỏ việc chưa đặt hạn, tham số lạ trả 400 `INVALID_QUERY`).
+- `node check.mjs spec <tệp spec>` sau khi sửa: `Kết quả: 7/7 mục đạt.` (đủ 7/7 loại trường hợp biên)
 
 ## 4. Lập plan
 
